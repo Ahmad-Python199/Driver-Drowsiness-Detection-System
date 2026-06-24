@@ -1,0 +1,6 @@
+{
+  "name": "DriveSafe AI",
+  "description": "Vigilance system for real-time driver drowsiness detection, featuring interactive live monitoring, analytics, and configurable alert states.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
